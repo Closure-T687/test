@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TFIT Tech Issues & Facts - common IT issues explained with quick facts and troubleshooting guidance." />
+  <title>TFIT - Tech Issues & Facts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">TFIT</a>
+      <button class="nav-toggle" aria-label="toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="pc-advice.html">PC Advice</a></li>
+        <li><a href="tech-issues.html">Tech Issues & Facts</a></li>
+        <li><a href="repair.html">Repair</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero hero--sub">
+    <div class="hero-grid"></div>
+    <div class="container hero-content hero-content--wide">
+      <p class="tagline">Issues Explained</p>
+      <h1>Tech <span class="typing-text" data-words='["Facts","Symptoms","Myths","Fixes"]'></span><span class="cursor">|</span></h1>
+      <p class="subtitle">Clean explanations for what’s happening, why it happens, and what to try first.</p>
+      <a class="btn btn-primary" href="index.html#contact">Ask a Technician</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 10px 0 70px; position:relative; z-index:2;">
+    <section class="services section-reveal" style="padding-top: 30px;">
+      <h2 class="section-title"><span class="neon-cyan">Tech Issues</span> &amp; Facts</h2>
+
+      <div class="services-grid" style="grid-template-columns: repeat(2, 1fr);">
+        <article class="service-card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="7"/></svg>
+          </div>
+          <h3>Blue screen (BSOD)</h3>
+          <p>Usually driver/hardware faults—collect the stop code first and avoid random reinstalls.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" style="color: var(--magenta)">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v14"/><path d="M8 21v-8h8v8"/><path d="M9 5a3 3 0 0 1 6 0"/></svg>
+          </div>
+          <h3>“No internet”</h3>
+          <p>Often DNS, router WAN, or adapter config. Test: router gateway → DNS → browser.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" style="color: var(--lime)">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <h3>Malware myths</h3>
+          <p>Not every slowdown is malware. Check event logs, startup items, and browser extensions.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7z"/></svg>
+          </div>
+          <h3>Performance dips</h3>
+          <p>Drivers, updates, overheating, failing SSD/HDD, or background sync services can be the cause.</p>
+        </article>
+      </div>
+
+      <div style="margin-top:16px; display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
+        <div class="about-card">
+          <span class="about-number">FACT</span>
+          <h3 style="margin:0 0 8px;">Screenshots win</h3>
+          <p style="margin:0; color:var(--muted); line-height:1.6; font-size:14px;">If something errors, capture it before troubleshooting changes things.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-number">TIP</span>
+          <h3 style="margin:0 0 8px;">Change one thing</h3>
+          <p style="margin:0; color:var(--muted); line-height:1.6; font-size:14px;">Avoid stacking fixes—single changes make the root cause easier to identify.</p>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo">TFIT</span>
+          <p>Professional Tech Fix IT Services</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pc-advice.html">PC Advice</a></li>
+            <li><a href="tech-issues.html">Tech Issues & Facts</a></li>
+            <li><a href="repair.html">Repair</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>Email: support@tfit.tech</p>
+          <p>Phone: (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TFIT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

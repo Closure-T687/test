@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TFIT PC Advice - troubleshooting tips and guides for common PC problems." />
+  <title>TFIT - PC Advice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">TFIT</a>
+      <button class="nav-toggle" aria-label="toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="pc-advice.html">PC Advice</a></li>
+        <li><a href="tech-issues.html">Tech Issues & Facts</a></li>
+        <li><a href="repair.html">Repair</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero hero--sub">
+    <div class="hero-grid"></div>
+    <div class="container hero-content hero-content--wide">
+      <p class="tagline">Guides & Tips</p>
+      <h1>PC <span class="typing-text" data-words='["Advice","Diagnostics","Upgrades","Optimization"]'></span><span class="cursor">|</span></h1>
+      <p class="subtitle">Quick, geek-approved steps to keep your PC stable, fast, and secure.</p>
+      <a class="btn btn-primary" href="index.html#contact">Book Diagnostics</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 10px 0 70px; position:relative; z-index:2;">
+    <section class="services section-reveal" style="padding-top: 30px;">
+      <h2 class="section-title"><span class="neon-cyan">PC Advice</span> Playbooks</h2>
+      <div class="services-grid" style="grid-template-columns: repeat(2, 1fr);">
+        <article class="service-card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3>Boot problems</h3>
+          <p>Check power, BIOS settings, storage health, and do a safe startup to isolate the cause.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" style="color: var(--magenta)">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+          </div>
+          <h3>Slow performance</h3>
+          <p>Scan startup apps, check disk space, review RAM usage, and verify Windows health.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon" style="color: var(--lime)">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <h3>WiFi drops</h3>
+          <p>Update drivers, tune router settings, and validate channels, DNS, and interference.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <h3>Data safety</h3>
+          <p>Back up before changes. Verify backups, check SMART, and keep recovery options ready.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo">TFIT</span>
+          <p>Professional Tech Fix IT Services</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pc-advice.html">PC Advice</a></li>
+            <li><a href="tech-issues.html">Tech Issues & Facts</a></li>
+            <li><a href="repair.html">Repair</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>Email: support@tfit.tech</p>
+          <p>Phone: (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TFIT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
